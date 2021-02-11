@@ -1,2 +1,5 @@
 ## 4/2
 Idag har jag färdig ställt er-diagramet, skapad databasen och påbörjat kodningen. Jag har bland annat skapa formeulär i slimfiler och börjar lite i app.rb. Jag har börjat användingen av helpers-funktioner. Nästa gång ska jag göra klart slimfilerna: login, register och påbörja hemskärmen. :)
+
+## 11/2
+Idag har jag skapat model.rb. Jag har skapat funtionerna för inloggning med däremot har jag inte gjort hur felhanteringen ska meddelas ännu. Det hade varit kul om det gick att text dök upp under text-fältet, vilket kanske går att lösa med localvariables som man skickar med text och därmed öppnar sidan igen. Exempelvis att man redirectar till en route som slim(:jfkkrf, locals:error....) typ så... Men det verkar som att allt spaaras som det ska i databasen vid registrering iaf. Nästa gång ska jag eventuellt experimentera med det jag skrev innan, fixa login-sidan och börja lite med CSS på dessa sidor.
