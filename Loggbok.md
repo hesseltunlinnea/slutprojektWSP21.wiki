@@ -3,3 +3,6 @@ Idag har jag färdig ställt er-diagramet, skapad databasen och påbörjat kodni
 
 ## 11/2
 Idag har jag skapat model.rb. Jag har skapat funtionerna för inloggning med däremot har jag inte gjort hur felhanteringen ska meddelas ännu. Det hade varit kul om det gick att text dök upp under text-fältet, vilket kanske går att lösa med localvariables som man skickar med text och därmed öppnar sidan igen. Exempelvis att man redirectar till en route som slim(:jfkkrf, locals:error....) typ så... Men det verkar som att allt spaaras som det ska i databasen vid registrering iaf. Nästa gång ska jag eventuellt experimentera med det jag skrev innan, fixa login-sidan och börja lite med CSS på dessa sidor.
+
+## 25/2
+Idag blev det inte mycket gjort då jag fastnade länge på små detaljer!! >:( Det tog jättlång tid innan jag såg att jag skrivet "password1" istället för "password". Och så strulade det men kopplingen till cssen :( Men jag fick inloggningen att funka iaf. Nästa gång: få css att funka, jobba lite css, fråga Emil kring mitt sätt att göra login- och registreringsidorna. Sedan kanske försöka med felmeddelandena och bolla med Emil hur detta kan gå till. 
