@@ -6,3 +6,6 @@ Idag har jag skapat model.rb. Jag har skapat funtionerna för inloggning med dä
 
 ## 25/2
 Idag blev det inte mycket gjort då jag fastnade länge på små detaljer!! >:( Det tog jättlång tid innan jag såg att jag skrivet "password1" istället för "password". Och så strulade det men kopplingen till cssen :( Men jag fick inloggningen att funka iaf. Nästa gång: få css att funka, jobba lite css, fråga Emil kring mitt sätt att göra login- och registreringsidorna. Sedan kanske försöka med felmeddelandena och bolla med Emil hur detta kan gå till. 
+
+## 4/3
+Nästa gång bör jag sortera views-filerna i mappar inuti views-mappen. 
