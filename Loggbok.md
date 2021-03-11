@@ -12,5 +12,5 @@ Nästa gång bör jag sortera views-filerna i mappar inuti views-mappen. Kolla u
 
 Jag insåg att anledningen till att css-filen inte upptäcktes var att min mappstruktur var lite felaktig - jag saknade nämligen public-mappen. Efter att ha skapat en sådan fungerade det som det skulle. Jag påbörjade också fnkttionen att lägga en ett fordon. Jag bestämde mig även för att ge bilarna ännu ett attribut nämligen en avatar. Planen är att avataren ska väljas med input-type radio. Värdet/value på aliternativet/option kommer att göra att jag kan nå bilden på avataren med samma namn. Nästa gång ska jag sortera views-filerna. Jag ska fortsätta med CSS. Jag börjar också fundera om jag behöver använda dynamiska routes för att nå information om bilens bokningar etc. Då skulle bilens id kunna vara i sökvägen/routen eller om det räcker med sessions. Borde kanske också påbörja felmeddelandena. 
 
-##11/3
+## 11/3
 Idag jobbade jag forsatt med funktionen att lägga till en bil. Jag vill att man ska välja avatar genom att klicka på bilden av avataren och det löste jag med genom att använda label-taggar som inhåller img-taggar. Nu är det bara kvar att designa det snyggare med css. Sedan måste jag se till att de sparas i databasen. Så nästa gång jag jag fixa i model.rb och för att avancera skulle man kunna se till att regnumret innehåller tre bokstäver i början och totalt 6 tecken. 
