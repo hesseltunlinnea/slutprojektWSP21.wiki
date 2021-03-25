@@ -19,4 +19,4 @@ Idag jobbade jag forsatt med funktionen att lägga till en bil. Jag vill att man
 Idag gjorde jag så att bilarna sparas i databasen, vilket ger via model.rb. Dessutom började jag på home-sidan som ska hämta information om både användaren och användarens bilar. Däremot kan jag behöva kolla upp om jag behöver skicka med sessions mellan varje route eller om det räcker vid inloggning. Jag har däremot inte ännu kontrollerat huruvida license_number innehåller 6 tecken vilket skulle kunna göras vid tid över. Jag har även börjat funderat på vad en admin skulle kunna ha för funktioner. Kanske kunna justera vems bilar tillhör vem. Nästa gång ska jag fortsätta med home och kanske med css.
 
 ## 25/3
-Idag laddade jag ner alla program på min egna dator istället eftersom skoldatorn krånglar. Jag fick dock lite problem eftersom flera inställningar var tvungna att ställa in. 
+Idag laddade jag ner alla program på min egna dator istället eftersom skoldatorn krånglar. Jag fick dock lite problem eftersom flera inställningar var tvungna att ställa in. Nästa gång: ngn form av felhanteringen eller koll eftersom även de som inte har bilar registrerade ännu ska kunna öppna home.
