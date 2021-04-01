@@ -20,3 +20,6 @@ Idag gjorde jag så att bilarna sparas i databasen, vilket ger via model.rb. Des
 
 ## 25/3
 Idag laddade jag ner alla program på min egna dator istället eftersom skoldatorn krånglar. Jag fick dock lite problem eftersom flera inställningar var tvungna att ställa in. Nästa gång: ngn form av felhanteringen eller koll eftersom även de som inte har bilar registrerade ännu ska kunna öppna home.
+
+## 1/4
+Jag har fixat css. Dessutom har jag lyckats skciak felmeddelande vid fel lösenord. Dock har jag inte lyckats om användarnamnet är fel. Jag måste hitta en metod där man kollar om användernamnet överhuvud taget finns i tabellen. 
