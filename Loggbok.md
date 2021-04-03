@@ -22,4 +22,6 @@ Idag gjorde jag så att bilarna sparas i databasen, vilket ger via model.rb. Des
 Idag laddade jag ner alla program på min egna dator istället eftersom skoldatorn krånglar. Jag fick dock lite problem eftersom flera inställningar var tvungna att ställa in. Nästa gång: ngn form av felhanteringen eller koll eftersom även de som inte har bilar registrerade ännu ska kunna öppna home.
 
 ## 1/4
-Jag har fixat css. Dessutom har jag lyckats skciak felmeddelande vid fel lösenord. Dock har jag inte lyckats om användarnamnet är fel. Jag måste hitta en metod där man kollar om användernamnet överhuvud taget finns i tabellen. 
+Jag har fixat css. Dessutom har jag lyckats skicka felmeddelande vid fel lösenord. Dock har jag inte lyckats om användarnamnet är fel. Jag måste hitta en metod där man kollar om användarnamnet överhuvud taget finns i tabellen. 
+
+## 2/4 Nu lyckades jag med att användarens bil ska synas på "home"-sidan. Jag använde mig av INNER JOIN vilket ersatte min tidigare metod. Detta gjorde att kommunikationen med databasen för detta endast krävde en rad istället för två. (Jag har bild på detta men blev lite osäker nu kring hur jag ska lägga in det hit.) Detta syns iaf i model.rb under funktionen user_car_information. Dock så använder jag den inbyggda funktionen ".first" vilket eventuellt gör att jag endast får första raden (detta kan jag kolla upp). För om jag hinner hade jag ju gärna gjort att man kan välja vilken av sina bilar man vill använda. 
