@@ -27,5 +27,8 @@ Jag har fixat css. Dessutom har jag lyckats skicka felmeddelande vid fel löseno
 ## 2/4 
 Nu lyckades jag med att användarens bil ska synas på "home"-sidan. Jag använde mig av INNER JOIN vilket ersatte min tidigare metod. Detta gjorde att kommunikationen med databasen för detta endast krävde en rad istället för två. (Jag har bild på detta men blev lite osäker nu kring hur jag ska lägga in det hit.) Detta syns iaf i model.rb under funktionen user_car_information. Dock så använder jag den inbyggda funktionen ".first" vilket eventuellt gör att jag endast får första raden (detta kan jag kolla upp). För om jag hinner hade jag ju gärna gjort att man kan välja vilken av sina bilar man vill använda. Funderar även om om jag ska spara bilen och regnumret som en session och om man byter bil byts värdet på denna session.
 
-##4/4
+## 4/4
 Planen idag var att spara bokningen i databasen. Jag ordnade ganska mycket css först. Jag valde även att spara car_id och user_id i sessions för att nå dessa även på bokningssidan. För dessa anser jag inte behöver vara särskilt "hemliga". Ursprungligen var ju tanken att kalendern skulle synas men input-egenskaperna gjorde det bara möjligt att klicka fram kalendern. Funktionen ligger i model.rb och anropas i app.rb
+
+## 5/4
+Målet för dagen är att planera och påbörja admin-funktionerna. Jag började med att skapa en tabell ("AdminUsers") i databasen med identifierarna (?) id som primärnyckeloch user_id som är en foregin key till Users. Osäker om jag kommer behöva använda primärnyckeln men för säkerhetsskull skapade jag det. 
