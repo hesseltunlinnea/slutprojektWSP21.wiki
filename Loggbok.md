@@ -32,3 +32,5 @@ Planen idag var att spara bokningen i databasen. Jag ordnade ganska mycket css f
 
 ## 5/4
 Målet för dagen är att planera och påbörja admin-funktionerna. Jag började med att skapa en tabell ("AdminUsers") i databasen med identifierarna (?) id som primärnyckeloch user_id som är en foregin key till Users. Osäker om jag kommer behöva använda primärnyckeln men för säkerhetsskull skapade jag det. Jag tänker just nu att jag ska skapa en separat funktion i model.rb som kontrollerar om användaren är admin. Och antagligen kommer funktionen anropas i app.rb under home där det också skapas en session att personen är admin. 
+
+Jag fick problem med att hämta informationen. Detta tror jag dock beror på att den inte upfattat att databasen har uppdaterats eftersom ajg testade att hämta datan från Users vilket gick. Så jaf får kolla vidare på detta. 
