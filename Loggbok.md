@@ -50,7 +50,7 @@ Helst vill man ju sortera baseras på datumet som bokningen gäller och inte dat
 ## 25/4
 Idag har jag fixat små saker som jag lagt åt sidan. Ex felmeddelande vid för kort lösenord vid registrering. Jag har även gjort så att du kan logga in utan att ha någon bil. Däremot så kan du inte öppna home page efter att du registrera en bild då den letar efter bokningar på bilen (vilket så klart ännu inte finns). Detta tänker jag fixa efter inlämning. Dessutom så funderar jag på hur man ska se till att ha samma bil. För just nu har jag gjort att registreringsnumret måste vara unikt - vilket det inte borde vara om man ska dela på bilen men å anda sidan vill jag ju inte att det då skapas en ny bil i databasen utan att personen i så fall skrivs in i relationstabellen CarUser och då tillskrivs samma bil som en annan utan att bilen förnyas. Jag vill kanske visa mer information på inställningar. Yardoc tänker jag också fixa efter inlämning. 
 
-## 8/5
+## 6/5
 Idag började jag med kompletteringen. Först och främst tog jag bort sessions från model då detta var en lättfixad miss. Jag fixade även buggen som gjorde att sidan kraschade om du inte hade bokningar på din bil och den andra buggen om man inte har angett bil. Jag använde mig även av ett before-block som kollar inför varje route om du är inloggad (och ananrs redirectar till login) och om du är admin. Jag har även gjort en liten lista på vad som ska göras: 
 
 * ** Ta bort sessions från model KLAR**
@@ -70,3 +70,6 @@ Idag började jag med kompletteringen. Först och främst tog jag bort sessions 
 
 ***
 
+
+## 8/5
+Idag tänkte jag fortsätta min kompletteringen och nu tänkte jag se över om jag kan få mer fler CRUD-aspekter. Därför tänker jag att man ska kunna radera en bokning och en bil. 
