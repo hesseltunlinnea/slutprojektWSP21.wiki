@@ -65,7 +65,7 @@ Idag började jag med kompletteringen. Först och främst tog jag bort sessions 
 * ta bort bokningar
 * ON DELETE CASCADE (ta bort saker är relaterade ifrån flera tabeller).
 * ev logga ut (sessions delete)
-* kolla genom dekumentationen eller är den på A-nivå?
+* kolla genom dokumentationen eller är den på A-nivå?
 
 
 ***
@@ -73,3 +73,13 @@ Idag började jag med kompletteringen. Först och främst tog jag bort sessions 
 
 ## 8/5
 Idag tänkte jag fortsätta min kompletteringen och nu tänkte jag se över om jag kan få mer fler CRUD-aspekter. Därför tänker jag att man ska kunna radera en bokning och en bil. 
+
+##19
+De senaste dagarna har jag fixat:
+yardoc
+restful routes
+uppdaterat projektplan/arkitektur
+before-block vilket bidrar till DRY-kod
+radera konto - on delete cascade
+ta bort sina egna bokningar (inte andras)
+fixat små buggar
