@@ -76,10 +76,10 @@ Idag tänkte jag fortsätta min kompletteringen och nu tänkte jag se över om j
 
 ##19
 De senaste dagarna har jag fixat:
-*yardoc
-*restful routes
-*uppdaterat projektplan/arkitektur
-*before-block vilket bidrar till DRY-kod
-*radera konto - on delete cascade
-*ta bort sina egna bokningar (inte andras)
-*fixat små buggar
+* yardoc
+* restful routes
+* uppdaterat projektplan/arkitektur
+* before-block vilket bidrar till DRY-kod
+* radera konto - on delete cascade
+* ta bort sina egna bokningar (inte andras)
+* fixat små buggar
